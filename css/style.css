@@ -1,0 +1,330 @@
+/* =========================
+   VARIABLES CSS (OBLIGATOIRE)
+========================= */
+:root {
+    --primary: #2563eb;
+    --secondary: #0f172a;
+    --light: #f8fafc;
+    --gray: #e2e8f0;
+    --text: #111;
+    --radius: 10px;
+    --shadow: 0 5px 15px rgba(0,0,0,0.1);
+    --transition: 0.3s ease;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+    --primary: #3b82f6;
+    --secondary: #f8fafc;
+    --light: #0f172a;
+    --gray: #1e293b;
+    --text: #f1f5f9;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--light);
+    color: var(--text);
+    transition: var(--transition);
+}
+
+h1, h2, h3 {
+    font-family: "Montserrat", sans-serif;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: var(--light);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text);
+    transition: var(--transition);
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+/* =========================
+   HERO INDEX
+========================= */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to right, var(--primary), #60a5fa);
+    color: white;
+    padding: 20px;
+}
+
+.hero button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: var(--radius);
+}
+
+/* =========================
+   HERO PAGE INTERNE
+========================= */
+.hero-page {
+    padding: 80px 20px;
+    text-align: center;
+    background: var(--gray);
+}
+
+/* =========================
+   STATS GRID
+========================= */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 50px;
+    text-align: center;
+}
+
+.stat {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* =========================
+   WHY SECTION (FLEXBOX)
+========================= */
+.why-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 40px;
+}
+
+.why-box {
+    flex: 1;
+    background: var(--gray);
+    padding: 20px;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.why-box:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   SPEAKERS GRID
+========================= */
+.grid-speakers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.speaker {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.speaker:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   SPONSORS (FLEXBOX)
+========================= */
+.sponsor-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.gold, .silver, .bronze {
+    padding: 20px;
+    border-radius: var(--radius);
+    color: white;
+}
+
+.gold { background: gold; }
+.silver { background: silver; }
+.bronze { background: #cd7f32; }
+
+/* =========================
+   TABS PROGRAMME
+========================= */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+.tabs button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* =========================
+   TABLE
+========================= */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+/* =========================
+   THEMES GRID (2x2)
+========================= */
+.grid-themes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.theme-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+.contact-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+.form-box, .info-box {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+/* =========================
+   FAQ (CSS ONLY)
+========================= */
+.faq-item p {
+    display: none;
+}
+
+.faq-item input {
+    display: none;
+}
+
+.faq-item input:checked + label + p {
+    display: block;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--secondary);
+    color: white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-speakers {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-container,
+    .contact-container,
+    .sponsor-container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 375px) {
+
+    .stats,
+    .grid-speakers,
+    .grid-themes {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+}
