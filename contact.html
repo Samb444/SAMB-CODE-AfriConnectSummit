@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Contact</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
 <header class="header">
-    <div class="logo">AfriConnect Summit</div>
+    <div class="logo">
+        <img src="image/logoo.png" alt="AfriConnectSummit" width="60px">AfriConnect Summit</div>
 
     <nav class="nav">
         <a href="index.html">Accueil</a>
@@ -19,12 +20,180 @@
     </nav>
 </header>
 
-<div class="container">
-    <h1>Contact</h1>
-    <p>Formulaire ou informations de contact.</p>
-</div>
+<main>
 
-<script src="script.js"></script>
+  
+    <section class="page-hero">
+        <h1>Contact & Inscription</h1>
+
+        <p>
+            <a href="index.html">Accueil</a> &gt; Contact
+        </p>
+    </section>
+
+   
+    <section class="contact-container">
+
+        
+        <div class="form-box">
+
+            <h2>Inscription</h2>
+
+            <form>
+
+                <label>Nom complet</label>
+                <input type="text" required>
+
+                <label>Email</label>
+                <input type="email" required>
+
+                <label>Téléphone</label>
+                <input type="tel" required>
+
+                <label>Type de participation</label>
+                <select>
+                    <option>Participant</option>
+                    <option>Intervenant</option>
+                    <option>Sponsor</option>
+                </select>
+
+                <label>Pays africain</label>
+                <select>
+                    <option>Sénégal</option>
+                    <option>Mali</option>
+                    <option>Ghana</option>
+                    <option>Côte d’Ivoire</option>
+                    <option>Guinée</option>
+                    <option>Nigeria</option>
+                    <option>Kenya</option>
+                    <option>Maroc</option>
+                    <option>Algérie</option>
+                    <option>Tunisie</option>
+                </select>
+
+                <label>Message / Motivation</label>
+                <textarea rows="5" required></textarea>
+
+                <button type="submit">Envoyer</button>
+
+            </form>
+
+        </div>
+
+      
+        <div class="info-box">
+
+            <h2>Informations</h2>
+
+            <p>📍 Dakar, Sénégal</p>
+            <p>📧 contact@africonnect.com</p>
+            <p>📞 +221 77 611 12 39</p>
+
+            <h3>Horaires</h3>
+            <p>Lundi - Vendredi : 9h - 18h</p>
+
+        </div>
+
+    </section>
+
+  
+    <section class="faq">
+
+        <h2>FAQ</h2>
+
+        <details>
+            <summary>Comment participer au sommet ?</summary>
+            <p>Remplissez simplement le formulaire d’inscription.</p>
+        </details>
+
+        <details>
+            <summary>Le sommet est-il gratuit ?</summary>
+            <p>Oui, l’accès est gratuit pour les étudiants.</p>
+        </details>
+
+        <details>
+            <summary>Où se déroule l’événement ?</summary>
+            <p>À Dakar, Sénégal.</p>
+        </details>
+
+        <details>
+            <summary>Peut-on devenir intervenant ?</summary>
+            <p>Oui, en envoyant une candidature via le formulaire.</p>
+        </details>
+
+        <details>
+            <summary>Y a-t-il un certificat ?</summary>
+            <p>Oui, un certificat est délivré à la fin de l’événement.</p>
+        </details>
+
+    </section>
+
+  
+    <section class="map">
+
+        <h2>Localisation</h2>
+
+      <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.4!2d-17.4677!3d14.6928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172b8f3a7b5a9%3A0x5b5c1d1d5f0a1b2c!2sDakar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2s!4v0000000000"
+    width="100%"
+    height="300"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+</iframe>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3 class="robs">AfriConnect Summit</h3>
+            <p >Sommet panafricain de la technologie et de l’innovation.</p>
+            <p>
+                AfriConnect Summit est un sommet panafricain dédié à la technologie, <br>
+                 à l’innovation et à l’entrepreneuriat. <br>
+                 Il réunit des étudiants, des développeurs, des entrepreneurs <br>
+                  et des experts venus de différents pays d’Afrique pour échanger, <br>
+                  apprendre et partager leurs expériences.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="robs">Navigation</h3>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="robs">Suivez-nous</h3>
+                   
+            <div class="socials">
+            <a href="#">Facebook</a><br>
+            <a href="#">Twitter</a><br>
+            <a href="#">LinkedIn</a>
+        </div>
+    </div>
+    
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> AfriConnect Summit. Tous droits réservés.</p>
+    </div>
+
+</footer>
+
+
+<script src="js/main.js"></script>
 
 </body>
 </html>
