@@ -53,163 +53,171 @@
  
     <section class="tabs">
 
-        <h2>Programme des 3 jours</h2>
+    <h2>Programme des 3 jours</h2>
 
-        <div class="tab-buttons">
-            <button>Jour 1</button>
-            <button>Jour 2</button>
-            <button>Jour 3</button>
-        </div>
+    <div class="tab-buttons">
+        <button class="tab-btn active" data-day="jour1">Jour 1</button>
+        <button class="tab-btn" data-day="jour2">Jour 2</button>
+        <button class="tab-btn" data-day="jour3">Jour 3</button>
+    </div>
 
-     
-        <div class="tab-content">
-            <h3>Jour 1</h3>
+    <!-- Jour 1 -->
+    <div class="tab-content active" id="jour1">
 
-            <table>
-                <tr>
-                    <th>Heure</th>
-                    <th>Session</th>
-                    <th>Intervenant</th>
-                    <th>Salle</th>
-                </tr>
+        <h3>Jour 1</h3>
 
-                <tr>
-                    <td>09h00</td>
-                    <td>Accueil</td>
-                    <td>Organisation</td>
-                    <td>Hall A</td>
-                </tr>
+        <table>
+            <tr>
+                <th>Heure</th>
+                <th>Session</th>
+                <th>Intervenant</th>
+                <th>Salle</th>
+            </tr>
 
-                <tr>
-                    <td>10h00</td>
-                    <td>Ouverture officielle</td>
-                    <td>Directeur</td>
-                    <td>Salle 1</td>
-                </tr>
+            <tr>
+                <td>09h00</td>
+                <td>Accueil</td>
+                <td>Organisation</td>
+                <td>Hall A</td>
+            </tr>
 
-                <tr>
-                    <td>11h00</td>
-                    <td>Innovation en Afrique</td>
-                    <td>Expert Tech</td>
-                    <td>Salle 2</td>
-                </tr>
+            <tr>
+                <td>10h00</td>
+                <td>Ouverture officielle</td>
+                <td>Directeur</td>
+                <td>Salle 1</td>
+            </tr>
 
-                <tr>
-                    <td>14h00</td>
-                    <td>Atelier Startup</td>
-                    <td>Coach</td>
-                    <td>Salle 3</td>
-                </tr>
+            <tr>
+                <td>11h00</td>
+                <td>Innovation en Afrique</td>
+                <td>Expert Tech</td>
+                <td>Salle 2</td>
+            </tr>
 
-                <tr>
-                    <td>16h00</td>
-                    <td>Networking</td>
-                    <td>Participants</td>
-                    <td>Hall B</td>
-                </tr>
-            </table>
-        </div>
+            <tr>
+                <td>14h00</td>
+                <td>Atelier Startup</td>
+                <td>Coach</td>
+                <td>Salle 3</td>
+            </tr>
 
-      
-        <div class="tab-content">
-            <h3>Jour 2</h3>
+            <tr>
+                <td>16h00</td>
+                <td>Networking</td>
+                <td>Participants</td>
+                <td>Hall B</td>
+            </tr>
 
-            <table>
-                <tr>
-                    <th>Heure</th>
-                    <th>Session</th>
-                    <th>Intervenant</th>
-                    <th>Salle</th>
-                </tr>
+        </table>
 
-                <tr>
-                    <td>09h00</td>
-                    <td>Conférence IA</td>
-                    <td>Spécialiste IA</td>
-                    <td>Salle 1</td>
-                </tr>
+    </div>
 
-                <tr>
-                    <td>11h00</td>
-                    <td>Table ronde</td>
-                    <td>Experts</td>
-                    <td>Salle 2</td>
-                </tr>
+    <!-- Jour 2 -->
+    <div class="tab-content" id="jour2">
 
-                <tr>
-                    <td>14h00</td>
-                    <td>Ateliers pratiques</td>
-                    <td>Formateurs</td>
-                    <td>Salle 3</td>
-                </tr>
+        <h3>Jour 2</h3>
 
-                <tr>
-                    <td>16h00</td>
-                    <td>Mentorat</td>
-                    <td>Mentors</td>
-                    <td>Salle 4</td>
-                </tr>
+        <table>
+            <tr>
+                <th>Heure</th>
+                <th>Session</th>
+                <th>Intervenant</th>
+                <th>Salle</th>
+            </tr>
 
-                <tr>
-                    <td>18h00</td>
-                    <td>Networking</td>
-                    <td>Participants</td>
-                    <td>Hall B</td>
-                </tr>
-            </table>
-        </div>
+            <tr>
+                <td>09h00</td>
+                <td>Conférence IA</td>
+                <td>Spécialiste IA</td>
+                <td>Salle 1</td>
+            </tr>
 
-       
-        <div class="tab-content">
-            <h3>Jour 3</h3>
+            <tr>
+                <td>11h00</td>
+                <td>Table ronde</td>
+                <td>Experts</td>
+                <td>Salle 2</td>
+            </tr>
 
-            <table>
-                <tr>
-                    <th>Heure</th>
-                    <th>Session</th>
-                    <th>Intervenant</th>
-                    <th>Salle</th>
-                </tr>
+            <tr>
+                <td>14h00</td>
+                <td>Ateliers pratiques</td>
+                <td>Formateurs</td>
+                <td>Salle 3</td>
+            </tr>
 
-                <tr>
-                    <td>10h00</td>
-                    <td>Présentation projets</td>
-                    <td>Étudiants</td>
-                    <td>Salle 1</td>
-                </tr>
+            <tr>
+                <td>16h00</td>
+                <td>Mentorat</td>
+                <td>Mentors</td>
+                <td>Salle 4</td>
+            </tr>
 
-                <tr>
-                    <td>12h00</td>
-                    <td>Évaluation</td>
-                    <td>Jury</td>
-                    <td>Salle 2</td>
-                </tr>
+            <tr>
+                <td>18h00</td>
+                <td>Networking</td>
+                <td>Participants</td>
+                <td>Hall B</td>
+            </tr>
 
-                <tr>
-                    <td>14h00</td>
-                    <td>Remise certificats</td>
-                    <td>Organisation</td>
-                    <td>Hall A</td>
-                </tr>
+        </table>
 
-                <tr>
-                    <td>16h00</td>
-                    <td>Clôture</td>
-                    <td>Direction</td>
-                    <td>Salle principale</td>
-                </tr>
+    </div>
 
-                <tr>
-                    <td>17h00</td>
-                    <td>Fin événement</td>
-                    <td>-</td>
-                    <td>-</td>
-                </tr>
-            </table>
-        </div>
+    <!-- Jour 3 -->
+    <div class="tab-content" id="jour3">
 
-    </section>
+        <h3>Jour 3</h3>
 
+        <table>
+            <tr>
+                <th>Heure</th>
+                <th>Session</th>
+                <th>Intervenant</th>
+                <th>Salle</th>
+            </tr>
+
+            <tr>
+                <td>10h00</td>
+                <td>Présentation projets</td>
+                <td>Étudiants</td>
+                <td>Salle 1</td>
+            </tr>
+
+            <tr>
+                <td>12h00</td>
+                <td>Évaluation</td>
+                <td>Jury</td>
+                <td>Salle 2</td>
+            </tr>
+
+            <tr>
+                <td>14h00</td>
+                <td>Remise certificats</td>
+                <td>Organisation</td>
+                <td>Hall A</td>
+            </tr>
+
+            <tr>
+                <td>16h00</td>
+                <td>Clôture</td>
+                <td>Direction</td>
+                <td>Salle principale</td>
+            </tr>
+
+            <tr>
+                <td>17h00</td>
+                <td>Fin événement</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
    
   <section class="themes">
 

@@ -390,4 +390,161 @@ observer.observe(element);
 
 });
 
+const tabButtons = document.querySelectorAll(".tab-btn");
+const tabContents = document.querySelectorAll(".tab-content");
+
+tabButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+        tabButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        tabContents.forEach(content => {
+            content.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const day = button.dataset.day;
+        document.getElementById(day).classList.add("active");
+
+    });
+});
+
+
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const speakerCards = document.querySelectorAll(".speaker-card");
+
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+
+    
+        filterButtons.forEach(btn => {
+
+            btn.classList.remove("active");
+
+        });
+
+
+        button.classList.add("active");
+
+
+        const filter = button.dataset.filter;
+
+
+
+        speakerCards.forEach(card => {
+
+
+            const category = card.dataset.category;
+
+
+
+            if(filter === "all" || category === filter){
+
+                card.style.display = "block";
+
+            }
+
+            else{
+
+                card.style.display = "none";
+
+            }
+
+
+        });
+
+
+    });
+
+
+});
+
+
+
+
+
+const contactForm = document.getElementById("contactForm");
+
+
+if(contactForm){
+
+
+contactForm.addEventListener("submit", function(e){
+
+
+    e.preventDefault();
+
+
+
+    const nom = document.getElementById("nom").value.trim();
+
+    const email = document.getElementById("email").value.trim();
+
+    const telephone = document.getElementById("telephone").value.trim();
+
+    const message = document.getElementById("message").value.trim();
+
+
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+
+    if(nom === ""){
+
+        alert("Veuillez entrer votre nom complet.");
+
+        return;
+
+    }
+
+
+
+    if(!emailRegex.test(email)){
+
+        alert("Veuillez entrer une adresse email valide.");
+
+        return;
+
+    }
+
+
+
+    if(telephone.length < 8 || isNaN(telephone)){
+
+        alert("Le numéro de téléphone doit contenir au moins 8 chiffres.");
+
+        return;
+
+    }
+
+
+
+    if(message === ""){
+
+        alert("Veuillez écrire votre motivation.");
+
+        return;
+
+    }
+
+
+
+    alert("Inscription envoyée avec succès !");
+
+
+    contactForm.reset();
+
+
+});
+
+
+}
 
