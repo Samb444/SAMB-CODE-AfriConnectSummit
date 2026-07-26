@@ -1,27 +1,39 @@
- 
+/* =====================================================
+   VARIABLES GLOBALES
+   Contient les couleurs, polices, ombres et paramètres
+   réutilisés dans tout le site
+===================================================== */
+
 :root {
 
-    --primary: #0F172A;
-    --secondary: #1E293B;
-    --accent: #22C55E;
-    --accent-hover: #16A34A;
+    --primary: #0F172A;          /* Couleur principale (bleu nuit) */
+    --secondary: #1E293B;        /* Couleur secondaire */
+    --accent: #22C55E;           /* Couleur d'accent (vert) */
+    --accent-hover: #16A34A;     /* Couleur au survol */
 
-    --white: #F8FAFC;
-    --gray: #64748B;
-    --light: #E2E8F0;
-    --dark: #020617;
+    --white: #F8FAFC;            /* Couleur claire principale */
+    --gray: #64748B;             /* Gris pour les textes secondaires */
+    --light: #E2E8F0;            /* Couleur claire pour les bordures */
+    --dark: #020617;             /* Couleur sombre principale */
 
-    --font-title: "Poppins", Arial, sans-serif;
-    --font-text: "Roboto", Arial, sans-serif;
+    --font-title: "Poppins", Arial, sans-serif; /* Police des titres */
+    --font-text: "Roboto", Arial, sans-serif;   /* Police du contenu */
 
-    --radius:12px;
+    --radius:12px;               /* Arrondi général des éléments */
 
     --shadow:
-    0 10px 25px rgba(0,0,0,0.15);
+    0 10px 25px rgba(0,0,0,0.15); /* Ombre utilisée sur les cartes */
 
-    --transition:0.3s ease;
+    --transition:0.3s ease;       /* Animation générale */
 
 }
+
+
+
+/* =====================================================
+   MODE SOMBRE
+   Modification des variables lorsque le thème dark est activé
+===================================================== */
 
 [data-theme="dark"] {
 
@@ -34,17 +46,25 @@
 
 }
 
+
+
+/* =====================================================
+   STYLE GLOBAL DU BODY EN MODE SOMBRE
+===================================================== */
+
 [data-theme="dark"] body{
 
-
     background:var(--white);
-
     color:var(--dark);
-
 
 }
 
 
+
+/* =====================================================
+   CARTES EN MODE SOMBRE
+   Adaptation des différents blocs du site
+===================================================== */
 
 [data-theme="dark"] .stat-card,
 [data-theme="dark"] .bento-item,
@@ -57,25 +77,23 @@
 
 
     background:var(--secondary);
-
     color:var(--dark);
-
 
 }
 
 
 
-
+/* Couleur des paragraphes en mode sombre */
 
 [data-theme="dark"] p{
 
-
     color:#CBD5E1;
-
 
 }
 
 
+
+/* Champs formulaire en mode sombre */
 
 [data-theme="dark"] input,
 [data-theme="dark"] select,
@@ -83,100 +101,99 @@
 
 
     background:#020617;
-
     color:white;
-
     border:1px solid #334155;
-
 
 }
 
+
+
+/* =====================================================
+   RESET CSS
+   Supprime les marges par défaut du navigateur
+===================================================== */
 
 *{
 
-
     margin:0;
-
     padding:0;
-
     box-sizing:border-box;
-
 
 }
 
 
+
+/* Défilement fluide lors des ancres */
 
 html{
 
-
     scroll-behavior:smooth;
-
 
 }
 
 
+
+/* =====================================================
+   STYLE GENERAL DU SITE
+===================================================== */
 
 body{
 
 
     font-family:var(--font-text);
-
     background:var(--white);
-
     color:var(--dark);
 
     line-height:1.6;
 
-
     transition:
-
     background var(--transition),
     color var(--transition);
 
-
 }
 
 
 
+/* =====================================================
+   STYLE DES IMAGES
+===================================================== */
 
 img{
 
-
     max-width:100%;
-
     display:block;
-
 
 }
 
 
 
+/* =====================================================
+   LIENS
+===================================================== */
 
 a{
 
-
     text-decoration:none;
-
     color:inherit;
-
     transition:var(--transition);
-
 
 }
 
 
 
+/* Suppression des puces des listes */
 
 ul{
 
-
     list-style:none;
-
 
 }
 
 
 
+/* =====================================================
+   TITRES PRINCIPAUX
+===================================================== */
 
 h1,
 h2,
@@ -184,27 +201,29 @@ h3{
 
 
     font-family:var(--font-title);
-
     text-align:center;
-    
-    
 
 
 }
 
 
+
+/* Style des titres de section */
 
 h2{
 
 
     color:var(--accent);
-
     margin-bottom:30px;
-    color:  #1E293B;
-    
-
 
 }
+
+
+
+/* =====================================================
+   HEADER FIXE
+   Barre de navigation présente sur toutes les pages
+===================================================== */
 
 .header{
 
@@ -212,7 +231,6 @@ h2{
     position:fixed;
 
     top:0;
-
     left:0;
 
     width:100%;
@@ -238,11 +256,11 @@ h2{
 
     transition:var(--transition);
 
-
 }
 
 
 
+/* Réduction du header après le scroll */
 
 .header.scrolled{
 
@@ -251,11 +269,13 @@ h2{
 
     box-shadow:var(--shadow);
 
-
 }
 
 
 
+/* =====================================================
+   LOGO DU SITE
+===================================================== */
 
 .logo{
 
@@ -276,7 +296,6 @@ h2{
 
 
 
-
 .logo img{
 
 
@@ -291,13 +310,16 @@ h2{
 
 
 
+/* =====================================================
+   MENU DE NAVIGATION
+===================================================== */
+
 .nav{
 
 
     display:flex;
 
     gap:25px;
-
 
 }
 
@@ -315,6 +337,7 @@ h2{
 
 
 
+/* Effet au survol des liens */
 
 .nav a:hover{
 
@@ -324,14 +347,15 @@ h2{
 
 }
 
-
-
+/* =====================================================
+   BOUTON CHANGEMENT DE THEME
+   Permet de basculer entre mode clair et mode sombre
+===================================================== */
 
 .theme-btn{
 
 
     width:45px;
-
     height:45px;
 
 
@@ -367,12 +391,12 @@ h2{
 
 
 
+/* Animation du bouton thème au survol */
 
 .theme-btn:hover{
 
 
     background:var(--accent);
-
 
     transform:rotate(20deg);
 
@@ -381,6 +405,7 @@ h2{
 
 
 
+/* Adaptation du bouton en mode sombre */
 
 [data-theme="dark"] .theme-btn{
 
@@ -396,6 +421,10 @@ h2{
 
 
 
+/* =====================================================
+   MENU BURGER
+   Affiché uniquement sur les écrans mobiles
+===================================================== */
 
 .burger{
 
@@ -426,6 +455,8 @@ h2{
 
 
 
+/* Les trois lignes du bouton burger */
+
 .burger span{
 
 
@@ -446,6 +477,12 @@ h2{
 
 
 
+/* =====================================================
+   CONTENU PRINCIPAL
+   Ajoute un espace pour éviter que le header fixe
+   cache le contenu
+===================================================== */
+
 main{
 
 
@@ -455,6 +492,13 @@ main{
 }
 
 
+
+
+
+/* =====================================================
+   SECTION HERO
+   Grande section d'accueil avec image de fond
+===================================================== */
 
 .hero,
 .page-hero{
@@ -493,6 +537,8 @@ main{
 
 
 
+/* Hero de la page d'accueil */
+
 .hero{
 
 
@@ -502,6 +548,8 @@ main{
 }
 
 
+
+/* Hero des pages internes */
 
 .page-hero{
 
@@ -513,6 +561,7 @@ main{
 
 
 
+/* Taille des grands titres */
 
 .hero h1,
 .page-hero h1{
@@ -527,6 +576,7 @@ main{
 
 
 
+/* Texte du hero */
 
 .hero p,
 .page-hero p{
@@ -540,6 +590,10 @@ main{
 
 
 
+
+/* =====================================================
+   BOUTONS GENERAUX DU SITE
+===================================================== */
 
 .btn{
 
@@ -569,6 +623,8 @@ main{
 
 
 
+/* Animation au survol */
+
 .btn:hover{
 
 
@@ -584,30 +640,45 @@ main{
 
 
 
+/* =====================================================
+   ANIMATION D'APPARITION DU HERO
+===================================================== */
+
 @keyframes fadeDown{
 
 
 from{
 
+
     opacity:0;
 
     transform:translateY(-30px);
 
+
 }
 
 
+
 to{
+
 
     opacity:1;
 
     transform:translateY(0);
 
-}
-
 
 }
 
 
+}
+
+
+
+
+
+/* =====================================================
+   SECTION STATISTIQUES
+===================================================== */
 
 .stats{
 
@@ -618,6 +689,8 @@ to{
 }
 
 
+
+/* Grille contenant les cartes statistiques */
 
 .stats-grid{
 
@@ -634,6 +707,10 @@ to{
 }
 
 
+
+
+
+/* Carte individuelle statistique */
 
 .stat-card{
 
@@ -660,6 +737,8 @@ to{
 
 
 
+/* Animation de la carte */
+
 .stat-card:hover{
 
 
@@ -670,6 +749,8 @@ to{
 
 
 
+/* Chiffre principal de la statistique */
+
 .stat-card h3{
 
 
@@ -677,13 +758,15 @@ to{
 
 
     color:var(--accent);
-
-    color: #000;
+    
+    color: #111827;
 
 
 }
 
 
+
+/* Texte descriptif */
 
 .stat-card p{
 
@@ -698,6 +781,12 @@ to{
 
 
 
+
+
+/* =====================================================
+   SECTION "POURQUOI PARTICIPER"
+===================================================== */
+
 .why{
 
 
@@ -707,6 +796,13 @@ to{
 }
 
 
+
+
+
+/* =====================================================
+   BENTO GRID
+   Organisation des blocs en grille moderne
+===================================================== */
 
 .bento-grid{
 
@@ -723,6 +819,10 @@ to{
 }
 
 
+
+
+
+/* Carte Bento */
 
 .bento-item{
 
@@ -745,6 +845,9 @@ to{
 }
 
 
+
+/* Effet au survol */
+
 .bento-item:hover{
 
 
@@ -754,6 +857,8 @@ to{
 }
 
 
+
+/* Bloc qui prend toute la largeur */
 
 .bento-item.large{
 
@@ -765,6 +870,8 @@ to{
 
 
 
+/* Titre dans les cartes Bento */
+
 .bento-item h3{
 
 
@@ -773,12 +880,14 @@ to{
 
     margin-bottom:15px;
 
-    color: #000;
+    color: #0F172A;
 
 
 }
 
 
+
+/* Texte des cartes */
 
 .bento-item p{
 
@@ -787,6 +896,11 @@ to{
 
 
 }
+
+/* =====================================================
+   APERÇU DES INTERVENANTS
+   Section présentant quelques intervenants sur la page accueil
+===================================================== */
 
 .speakers-preview{
 
@@ -800,6 +914,8 @@ to{
 }
 
 
+
+/* Grille des intervenants */
 
 .speakers-grid{
 
@@ -819,6 +935,13 @@ to{
 }
 
 
+
+
+
+/* =====================================================
+   CARTE INTERVENANT
+   Style commun pour les intervenants
+===================================================== */
 
 .speaker,
 .speaker-card{
@@ -846,6 +969,8 @@ to{
 
 
 
+/* Animation au survol */
+
 .speaker:hover,
 .speaker-card:hover{
 
@@ -856,6 +981,10 @@ to{
 }
 
 
+
+
+
+/* Image ronde des intervenants */
 
 .speaker img,
 .speaker-card img{
@@ -880,16 +1009,22 @@ to{
 
 
 
+/* Nom de l'intervenant */
+
 .speaker h3,
 .speaker-card h3{
 
 
     color:var(--accent);
 
+    color: #0F172A;
+
 
 }
 
 
+
+/* Description de l'intervenant */
 
 .speaker p,
 .speaker-card p{
@@ -903,6 +1038,11 @@ to{
 
 
 
+
+/* =====================================================
+   SECTION SPONSORS
+===================================================== */
+
 .sponsors{
 
 
@@ -915,6 +1055,10 @@ to{
 }
 
 
+
+
+
+/* Conteneur des logos sponsors */
 
 .sponsors-container{
 
@@ -937,6 +1081,10 @@ to{
 }
 
 
+
+
+
+/* Logo des sponsors */
 
 .sponsors-container img{
 
@@ -969,6 +1117,8 @@ to{
 
 
 
+/* Animation des logos */
+
 .sponsors-container img:hover{
 
 
@@ -981,6 +1131,11 @@ to{
 
 
 
+/* =====================================================
+   SECTION PROGRAMME
+   Gestion des onglets des différents jours
+===================================================== */
+
 .tabs{
 
 
@@ -990,6 +1145,10 @@ to{
 }
 
 
+
+
+
+/* Boutons des onglets */
 
 .tab-buttons{
 
@@ -1009,6 +1168,8 @@ to{
 }
 
 
+
+/* Style des boutons */
 
 .tab-buttons button{
 
@@ -1038,6 +1199,8 @@ to{
 
 
 
+/* Bouton actif ou survolé */
+
 .tab-buttons button:hover,
 .tab-buttons button.active{
 
@@ -1050,6 +1213,9 @@ to{
 
 
 
+
+/* Animation du contenu des onglets */
+
 .tab-content{
 
 
@@ -1060,6 +1226,10 @@ to{
 
 
 
+
+
+/* Animation d'apparition */
+
 @keyframes fadeIn{
 
 
@@ -1068,18 +1238,17 @@ from{
 
 opacity:0;
 
-
 transform:translateY(20px);
 
 
 }
 
 
+
 to{
 
 
 opacity:1;
-
 
 transform:translateY(0);
 
@@ -1092,6 +1261,10 @@ transform:translateY(0);
 
 
 
+
+/* =====================================================
+   TABLEAU DU PROGRAMME
+===================================================== */
 
 table{
 
@@ -1118,6 +1291,10 @@ table{
 
 
 
+
+
+/* En-tête du tableau */
+
 th{
 
 
@@ -1133,6 +1310,10 @@ th{
 }
 
 
+
+
+
+/* Cellules du tableau */
 
 td{
 
@@ -1150,6 +1331,10 @@ td{
 
 
 
+
+
+/* Alternance des lignes */
+
 tr:nth-child(even){
 
 
@@ -1159,6 +1344,12 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* =====================================================
+   SECTION THEMES
+===================================================== */
 
 .themes{
 
@@ -1170,6 +1361,8 @@ tr:nth-child(even){
 
 
 
+/* Grille spécifique des thèmes */
+
 .themes .bento-grid{
 
 
@@ -1180,6 +1373,8 @@ tr:nth-child(even){
 
 
 
+/* Hauteur minimale des cartes */
+
 .themes .bento-item{
 
 
@@ -1189,6 +1384,12 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* =====================================================
+   FILTRES DES INTERVENANTS
+===================================================== */
 
 .filters{
 
@@ -1202,6 +1403,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Groupe des boutons filtres */
 
 .filter-buttons{
 
@@ -1221,6 +1426,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Boutons de filtrage */
 
 .filter-buttons button{
 
@@ -1250,6 +1459,8 @@ tr:nth-child(even){
 
 
 
+/* Etat actif du filtre */
+
 .filter-buttons button:hover,
 .filter-buttons button.active{
 
@@ -1258,6 +1469,15 @@ tr:nth-child(even){
 
 
 }
+
+
+
+
+
+/* =====================================================
+   PAGE CONTACT
+   Organisation formulaire + informations
+===================================================== */
 
 .contact-container{
 
@@ -1277,6 +1497,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Bloc formulaire et informations */
 
 .form-box,
 .info-box{
@@ -1301,6 +1525,8 @@ tr:nth-child(even){
 
 
 
+/* Animation au survol */
+
 .form-box:hover,
 .info-box:hover{
 
@@ -1311,6 +1537,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Labels du formulaire */
 
 .form-box label{
 
@@ -1327,6 +1557,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Champs du formulaire */
 
 .form-box input,
 .form-box select,
@@ -1358,6 +1592,10 @@ tr:nth-child(even){
 
 
 
+
+
+/* Effet focus sur les champs */
+
 .form-box input:focus,
 .form-box select:focus,
 .form-box textarea:focus{
@@ -1373,6 +1611,10 @@ tr:nth-child(even){
 
 
 
+
+
+/* Zone texte */
+
 .form-box textarea{
 
 
@@ -1381,7 +1623,10 @@ tr:nth-child(even){
 
 }
 
-
+/* =====================================================
+   BOUTON DU FORMULAIRE
+   Style du bouton d'envoi
+===================================================== */
 
 .form-box button{
 
@@ -1411,6 +1656,8 @@ tr:nth-child(even){
 
 
 
+/* Animation du bouton */
+
 .form-box button:hover{
 
 
@@ -1423,6 +1670,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Texte des informations de contact */
 
 .info-box p{
 
@@ -1439,6 +1690,11 @@ tr:nth-child(even){
 
 
 
+/* =====================================================
+   SECTION FAQ
+   Questions/réponses avec la balise details HTML
+===================================================== */
+
 .faq{
 
 
@@ -1448,6 +1704,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Bloc question FAQ */
 
 .faq details{
 
@@ -1474,6 +1734,8 @@ tr:nth-child(even){
 
 
 
+/* Animation au survol */
+
 .faq details:hover{
 
 
@@ -1483,6 +1745,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Titre de la question */
 
 .faq summary{
 
@@ -1497,10 +1763,11 @@ tr:nth-child(even){
 
     color: #0F172A;
 
-
 }
 
 
+
+/* Contenu de la réponse */
 
 .faq p{
 
@@ -1513,6 +1780,11 @@ tr:nth-child(even){
 
 
 
+
+/* =====================================================
+   SECTION CARTE GOOGLE MAPS
+===================================================== */
+
 .map{
 
 
@@ -1522,6 +1794,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Cadre de la carte */
 
 .map iframe{
 
@@ -1545,6 +1821,13 @@ tr:nth-child(even){
 
 
 
+
+
+/* =====================================================
+   FOOTER
+   Pied de page du site
+===================================================== */
+
 .footer{
 
 
@@ -1560,6 +1843,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Organisation des colonnes du footer */
 
 .footer-container{
 
@@ -1577,6 +1864,10 @@ tr:nth-child(even){
 
 
 
+
+
+/* Chaque colonne */
+
 .footer-col{
 
 
@@ -1586,6 +1877,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Titres des colonnes */
 
 .footer-col h3{
 
@@ -1600,6 +1895,10 @@ tr:nth-child(even){
 
 
 
+
+
+/* Texte du footer */
+
 .footer-col p{
 
 
@@ -1609,6 +1908,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Liste du footer */
 
 .footer ul li{
 
@@ -1620,6 +1923,10 @@ tr:nth-child(even){
 
 
 
+
+
+/* Liens du footer */
+
 .footer a{
 
 
@@ -1630,6 +1937,8 @@ tr:nth-child(even){
 
 
 
+/* Effet sur les liens */
+
 .footer a:hover{
 
 
@@ -1639,6 +1948,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Réseaux sociaux */
 
 .socials a{
 
@@ -1652,6 +1965,10 @@ tr:nth-child(even){
 }
 
 
+
+
+
+/* Bas du footer */
 
 .footer-bottom{
 
@@ -1673,6 +1990,11 @@ tr:nth-child(even){
 
 
 
+
+/* =====================================================
+   BOUTON RETOUR EN HAUT
+   Apparaît après le scroll avec JavaScript
+===================================================== */
 
 #topBtn{
 
@@ -1723,6 +2045,8 @@ tr:nth-child(even){
 
 
 
+/* Animation du bouton */
+
 #topBtn:hover{
 
 
@@ -1736,6 +2060,12 @@ tr:nth-child(even){
 
 
 
+
+
+/* =====================================================
+   ANIMATION APPARITION AU SCROLL
+   Utilisée avec IntersectionObserver en JavaScript
+===================================================== */
 
 .fade-in{
 
@@ -1767,6 +2097,11 @@ tr:nth-child(even){
 
 
 
+
+/* =====================================================
+   IMAGES DE FOND DES PAGES
+===================================================== */
+
 body.home,
 body.intervenants-page,
 body.contact-page{
@@ -1785,6 +2120,9 @@ body.contact-page{
 
 
 
+
+
+/* Image arrière-plan accueil */
 
 body.home{
 
@@ -1808,6 +2146,9 @@ url("../image/accruil.jpeg");
 
 
 
+
+
+/* Image arrière-plan intervenants */
 
 body.intervenants-page{
 
@@ -1833,6 +2174,8 @@ url("../image/in.jpeg");
 
 
 
+/* Image arrière-plan contact */
+
 body.contact-page{
 
 
@@ -1855,6 +2198,12 @@ url("../image/contact.jpeg");
 
 
 
+
+
+/* =====================================================
+   RESPONSIVE TABLETTE
+   Adaptation pour écrans inférieurs à 900px
+===================================================== */
 
 @media(max-width:900px){
 
@@ -1906,6 +2255,12 @@ text-align:center;
 
 
 
+
+/* =====================================================
+   RESPONSIVE MOBILE
+   Adaptation pour smartphones
+===================================================== */
+
 @media(max-width:768px){
 
 
@@ -1920,6 +2275,10 @@ padding:15px 20px;
 
 
 
+
+
+/* Affichage du bouton burger */
+
 .burger{
 
 
@@ -1930,6 +2289,9 @@ display:flex;
 
 
 
+
+
+/* Menu mobile caché par défaut */
 
 .nav{
 
@@ -1965,6 +2327,8 @@ display:none;
 
 
 
+/* Ouverture du menu avec JavaScript */
+
 .nav.active{
 
 
@@ -1974,6 +2338,10 @@ display:flex;
 }
 
 
+
+
+
+/* Réduction des titres */
 
 .hero h1,
 .page-hero h1{
@@ -1985,6 +2353,10 @@ font-size:2rem;
 }
 
 
+
+
+
+/* Passage des grilles en une colonne */
 
 .stats-grid,
 .bento-grid,
@@ -1999,6 +2371,10 @@ grid-template-columns:1fr;
 
 
 
+
+
+/* Correction Bento large */
+
 .bento-item.large{
 
 
@@ -2009,6 +2385,9 @@ grid-column:span 1;
 
 
 
+
+
+/* Boutons programme en colonne */
 
 .tab-buttons{
 
@@ -2023,6 +2402,10 @@ align-items:center;
 
 
 
+
+
+/* Taille tableau mobile */
+
 table{
 
 
@@ -2030,6 +2413,7 @@ font-size:14px;
 
 
 }
+
 
 
 
@@ -2043,10 +2427,15 @@ flex-direction:column;
 }
 
 
-
 }
 
 
+
+
+
+/* =====================================================
+   PETITS ECRANS (375px)
+===================================================== */
 
 @media(max-width:375px){
 
@@ -2066,7 +2455,6 @@ font-size:16px;
 
 
 width:45px;
-
 
 height:45px;
 
@@ -2103,165 +2491,171 @@ font-size:30px;
 
 }
 
+
 }
+
+
+
+
+
+/* =====================================================
+   ELEMENTS COMPLEMENTAIRES
+===================================================== */
+
+
+/* Texte blanc spécifique */
 
 .bb{
-    color: white;
-}
-
-.tab-content {
-    display: none;
-}
-
-.tab-content.active {
-    display: block;
-}
-
-.tab-buttons {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.tab-btn {
-    padding: 12px 25px;
-    margin: 5px;
-    border: none;
-    cursor: pointer;
-    border-radius: 8px;
-    background: var(--light);
-    transition: 0.3s;
-}
-
-.tab-btn.active {
-    background: var(--accent);
-    color: white;
-}
-
-.speaker-card img {
-
-    width: 100%;
-    height: 280px;
-
-    object-fit: contain;
-
-    background: #f8fafc;
-
-    border-radius: 12px;
-
-    padding: 10px;
-
-}
-
-
-
-.speakers-preview .speaker img {
-
-    width: 150px;
-    height: 180px;
-
-    object-fit: contain;
-
-    background: var(--white);
-
-    border-radius: 12px;
-
-    padding: 8px;
-
-    display: block;
-
-    margin: 0 auto;
-
-}
-
-
-/* ===========================
-   FORMULAIRE CONTACT
-=========================== */
-
-.form-grid{
-
-    display:grid;
-
-    grid-template-columns: repeat(2, 1fr);
-
-    gap:20px;
-
-}
-
-
-.form-group{
-
-    display:flex;
-
-    flex-direction:column;
-
-}
-
-
-.form-group label{
-
-    margin-bottom:8px;
-
-    font-weight:bold;
-
-}
-
-
-.form-group input,
-.form-group select,
-.form-group textarea{
-
-    width:100%;
-
-    padding:12px;
-
-    border-radius:8px;
-
-    border:1px solid var(--light);
-
-    font-size:15px;
-
-}
-
-
-/* Message prend toute la largeur */
-
-.form-group:last-child{
-
-    grid-column:1 / -1;
-
-}
-
-
-
-button[type="submit"]{
-
-    margin-top:20px;
-
-    padding:12px 30px;
-
-    border:none;
-
-    border-radius:8px;
-
-    background:var(--accent);
 
     color:white;
 
-    cursor:pointer;
+}
+
+
+
+/* Gestion des onglets programme */
+
+.tab-content{
+
+    display:none;
 
 }
 
 
 
-/* Responsive mobile */
+/* Onglet actif affiché */
 
-@media(max-width:768px){
+.tab-content.active{
 
-    .form-grid{
+    display:block;
 
-        grid-template-columns:1fr;
+}
 
-    }
 
+
+
+
+/* Boutons des onglets */
+
+.tab-buttons{
+
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+.tab-btn{
+
+
+    padding:12px 25px;
+
+
+    margin:5px;
+
+
+    border:none;
+
+
+    cursor:pointer;
+
+
+    border-radius:8px;
+
+
+    background:var(--light);
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+/* Onglet sélectionné */
+
+.tab-btn.active{
+
+
+    background:var(--accent);
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+/* =====================================================
+   IMAGE DES CARTES INTERVENANTS
+===================================================== */
+
+.speaker-card img{
+
+
+    width:100%;
+
+
+    height:280px;
+
+
+    object-fit:contain;
+
+
+    background:#f8fafc;
+
+
+    border-radius:12px;
+
+
+    padding:10px;
+
+
+}
+
+
+
+
+
+/* Image intervenant sur la page accueil */
+
+.speakers-preview .speaker img{
+
+
+    width:150px;
+
+
+    height:180px;
+
+
+    object-fit:contain;
+
+
+    background:var(--white);
+
+
+    border-radius:12px;
+
+
+    padding:8px;
+
+
+    display:block;
+
+
+    margin:0 auto;
+
+
+}
+
+.BB{
+    color: #0F172A;
 }
